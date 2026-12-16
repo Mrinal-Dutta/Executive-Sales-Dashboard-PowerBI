@@ -12,7 +12,7 @@ The dashboard allows users to monitor key performance indicators, analyze monthl
 
 ## 📸 Dashboard Preview
 
-![Executive Sales Dashboard](images/dashboard.png)
+![Executive Sales Dashboard](dashboard.png)
 
 ## 🎯 Key Performance Indicators (KPIs)
 
